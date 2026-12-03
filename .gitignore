@@ -1,0 +1,24 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend builds
+node_modules/
+.output/
+.vercel/
+.nitro/
+.tanstack/
+dist/
+dist-ssr/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log
